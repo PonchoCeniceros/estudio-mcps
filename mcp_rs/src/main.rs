@@ -3,7 +3,7 @@
 // El cliente (Claude Code, por ejemplo) lanza este programa como proceso hijo
 // y le habla por stdin/stdout.
 //
-// correr: cargo run --example stdio
+// correr: cargo run
 //
 use mcp_rs::Server;
 use rmcp::{ServiceExt, transport::stdio};
