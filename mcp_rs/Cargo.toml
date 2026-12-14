@@ -1,0 +1,11 @@
+[package]
+name = "mcp_rs"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+axum = "0.8.9"
+rmcp = { version = "3.12.0", features = ["server", "macros", "transport-streamable-http-server", "transport-io"] }
+schemars = "1.2.3"
+serde = { version = "1.0.229", features = ["derive"] }
+tokio = { version = "1.54.1", features = ["full"] }
